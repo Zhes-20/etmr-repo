@@ -1,7 +1,7 @@
 {
   "name": "Official ETMR Store",
   "version": 2,
-  "updated": "2026-11-09T17:30:36.255532Z",
+  "updated": "2026-11-30T18:11:16.469491Z",
   "apps": [
     {
       "id": "com.zhes.counter",
@@ -410,6 +410,27 @@
       },
       "createdAt": "2026-11-09T12:39:19+00:00",
       "updatedAt": "2026-11-09"
+    },
+    {
+      "id": "com.samrat.gillavr",
+      "name": "Gilla VR",
+      "version": "1.0.0",
+      "author": "@Beketov_samrat",
+      "description": "GILLA многопользовательская VR-игра в жанре хоррора для шлемов с физикой передвижения руками в стиле Gorilla Tag",
+      "display": "scene",
+      "type": "universal",
+      "minApiVersion": 2,
+      "icon": "apps/com.samrat.gillavr/icon.png",
+      "preview": "apps/com.samrat.gillavr/preview.png",
+      "platforms": {
+        "Universal": {
+          "url": "apps/com.samrat.gillavr/app_universal.emr",
+          "size": 8262827,
+          "sha256": "68cf18d161408fad3f39a2218ec9ecf8e71e434ee00c79ded94bf5e3a7a9dab8"
+        }
+      },
+      "createdAt": "2026-11-22T09:04:46+00:00",
+      "updatedAt": "2026-11-30"
     }
   ]
 }
