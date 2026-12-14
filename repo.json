@@ -1,7 +1,7 @@
 {
   "name": "Official ETMR Store",
   "version": 2,
-  "updated": "2026-12-07T12:14:35.859053Z",
+  "updated": "2026-12-14T12:26:00.954347Z",
   "apps": [
     {
       "id": "com.zhes.counter",
@@ -435,7 +435,7 @@
     {
       "id": "com.kill21309.doom",
       "name": "LDOOM",
-      "version": "1.0",
+      "version": "1.2",
       "author": "Kill21309",
       "description": "🇷🇺: Попытка создать движок для doom на etmr.\nНужны контроллеры!! Чтобы импортировать свой .wad нужно закинуть его по пути:\nАндроид – Android/data/com.Zhes.EnJoyTheMR/files\nАйфон – Корень папки EnJoyTheMR.\n🇺🇸: Attempting to create a Doom engine using ETMR.\nYou need gamepad!!! To import your .wad, you need to put it in this path:\nAndroid – Android/data/com.Zhes.EnJoyTheMR/files\niPhone – Root of the EnJoyTheMR folder. (Warning: here i use translator to translate my russian sentence, it might have some issues with translating)",
       "display": "scene",
@@ -446,17 +446,17 @@
       "platforms": {
         "iOS": {
           "url": "apps/com.kill21309.doom/app_ios.emr",
-          "size": 5114283,
-          "sha256": "e76481a9372de7f9be7247fc37b5505e00dd0d5b8c2f48b338a20fe521794c71"
+          "size": 5371516,
+          "sha256": "567dcc4dcef05b22b72bdf4de01bfbe47b426898b96e21db0c71b4c579e783f5"
         },
         "Android": {
           "url": "apps/com.kill21309.doom/app_android.emr",
-          "size": 5118756,
-          "sha256": "568f1478619eff5a23250a9afa07f7bb4c1c6a99eca38f8c84d3a8ba1baea6a4"
+          "size": 5371630,
+          "sha256": "895daf80a7dcc32fe35413e87c4cea0117668e3f82ec0e01994a4d5e730d8d89"
         }
       },
       "createdAt": "2026-12-06T16:39:31+00:00",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-14"
     }
   ]
 }
