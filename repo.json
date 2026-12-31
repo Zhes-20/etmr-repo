@@ -4,6 +4,32 @@
   "updated": "2026-12-31T14:13:09.100812Z",
   "apps": [
     {
+      "id": "com.enjoythemr.newyeargame",
+      "name": "До полуночи",
+      "version": "1.0.1",
+      "author": "Zhes",
+      "description": "Новогодний кроссплей: Великаны ETMR (Дед Мороз и Ледяной Король) и телефонные игроки у Главной Ёлки + Песочница!",
+      "display": "scene",
+      "type": "bundle",
+      "minApiVersion": 2,
+      "icon": "apps/com.zhes.newyeargame/icon.png",
+      "preview": "apps/com.zhes.newyeargame/preview.png",
+      "platforms": {
+        "iOS": {
+          "url": "apps/com.zhes.newyeargame/app_ios.emr",
+          "size": 8351131,
+          "sha256": "82f3458635c8bdef34b7e148959ea0dcbf2800260787adafd7285295d6b9aa26"
+        },
+        "Android": {
+          "url": "apps/com.zhes.newyeargame/app_android.emr",
+          "size": 9002013,
+          "sha256": "cea59ca63262ea59d90430db0353d16c2cd927d07e1041b86aca6d57b2289500"
+        }
+      },
+      "createdAt": "2026-12-31T14:07:09+00:00",
+      "updatedAt": "2026-12-31"
+    },
+    {
       "id": "com.zhes.counter",
       "name": "Counter",
       "version": "30.07.23",
@@ -457,32 +483,6 @@
       },
       "createdAt": "2026-12-06T16:39:31+00:00",
       "updatedAt": "2026-12-22"
-    },
-    {
-      "id": "com.enjoythemr.newyeargame",
-      "name": "До полуночи",
-      "version": "1.0.1",
-      "author": "Zhes",
-      "description": "Новогодний кроссплей: Великаны ETMR (Дед Мороз и Ледяной Король) и телефонные игроки у Главной Ёлки + Песочница!",
-      "display": "scene",
-      "type": "bundle",
-      "minApiVersion": 2,
-      "icon": "apps/com.zhes.newyeargame/icon.png",
-      "preview": "apps/com.zhes.newyeargame/preview.png",
-      "platforms": {
-        "iOS": {
-          "url": "apps/com.zhes.newyeargame/app_ios.emr",
-          "size": 8351131,
-          "sha256": "82f3458635c8bdef34b7e148959ea0dcbf2800260787adafd7285295d6b9aa26"
-        },
-        "Android": {
-          "url": "apps/com.zhes.newyeargame/app_android.emr",
-          "size": 9002013,
-          "sha256": "cea59ca63262ea59d90430db0353d16c2cd927d07e1041b86aca6d57b2289500"
-        }
-      },
-      "createdAt": "2026-12-31T14:07:09+00:00",
-      "updatedAt": "2026-12-31"
     }
   ]
 }
